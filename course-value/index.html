@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Оцените полную стоимость курса и рассчитайте, какая прибавка к доходу покроет её за выбранный срок после обучения.">
+  <link rel="canonical" href="https://sdelai-vybor.ru/course-value/">
+  <link rel="stylesheet" href="/fonts/manrope.css">
+  <link rel="stylesheet" href="/assets/decisions.css">
+  <script type="module" src="/assets/decision-ui.mjs"></script>
+  <title>Стоит ли платить за обучение? — Сделай выбор</title>
+</head>
+<body class="decision-page">
+  <main>
+    <a href="/">Все тренажёры</a>
+    <h1>Стоит ли платить за обучение?</h1>
+    <p>Оцените полную стоимость курса и рассчитайте, какая прибавка к доходу покроет её за выбранный срок после обучения.</p>
+    <form class="decision-form" data-calculator="course-value">
+      <label>Цена курса, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Время на обучение, часов<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Сколько для вас стоит час, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Срок окупаемости, месяцев<input type="number" inputmode="numeric" min="1" max="1200" required></label>
+      <button type="submit">Рассчитать</button>
+    </form>
+    <noscript><p>Для выполнения расчёта включите JavaScript.</p></noscript>
+    <section class="decision-result" tabindex="-1" aria-labelledby="decision-result-title" hidden>
+      <h2 id="decision-result-title">Результат</h2>
+      <dl></dl>
+    </section>
+    <p>Если хотите учесть только оплату курса, укажите нулевую стоимость часа. Расчёт предполагает постоянную прибавку к доходу после обучения.</p>
+  </main>
+</body>
+</html>

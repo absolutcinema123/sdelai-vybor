@@ -1,0 +1,54 @@
+.decision-links, .decision-page {
+  font-family: Manrope, system-ui, sans-serif;
+  color: #eef1fa;
+  background: #070a12;
+}
+.decision-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: .35rem 1.15rem;
+  padding: .65rem 1rem;
+  border-bottom: 1px solid #29334b;
+  font-size: .9rem;
+}
+.decision-links a, .decision-page a { color: #b7c8ff; }
+.decision-page { margin: 0; color-scheme: dark; }
+.decision-page main {
+  width: min(100% - 2rem, 42rem);
+  margin: clamp(2rem, 8vw, 5rem) auto;
+}
+.decision-page h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.1; }
+.decision-page p { color: #c3ccdf; line-height: 1.6; }
+.decision-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+.decision-form label { display: grid; align-content: space-between; gap: .45rem; }
+.decision-form input, .decision-form button {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: .65rem .8rem;
+  border-radius: .65rem;
+  font: inherit;
+}
+.decision-form input { background: #11182a; border: 1px solid #526081; }
+.decision-form button {
+  grid-column: 1 / -1;
+  background: #b7c8ff;
+  color: #071022;
+  border: 0;
+  font-weight: 800;
+  cursor: pointer;
+}
+.decision-page :focus-visible, .decision-links :focus-visible {
+  outline: 2px solid #b7c8ff;
+  outline-offset: 3px;
+}
+.decision-result { border-top: 1px solid #526081; }
+.decision-result dt { color: #c3ccdf; }
+.decision-result dd { font-size: 1.25rem; font-weight: 800; margin: .25rem 0 1rem; }

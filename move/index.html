@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сравните, сколько денег остаётся в месяц сейчас и после переезда. Учтите залог, перевозку вещей и другие разовые расходы.">
+  <link rel="canonical" href="https://sdelai-vybor.ru/move/">
+  <link rel="stylesheet" href="/fonts/manrope.css">
+  <link rel="stylesheet" href="/assets/decisions.css">
+  <script type="module" src="/assets/decision-ui.mjs"></script>
+  <title>Переезжать или остаться? — Сделай выбор</title>
+</head>
+<body class="decision-page">
+  <main>
+    <a href="/">Все тренажёры</a>
+    <h1>Переезжать или остаться?</h1>
+    <p>Сравните, сколько денег остаётся в месяц сейчас и после переезда. Учтите залог, перевозку вещей и другие разовые расходы.</p>
+    <form class="decision-form" data-calculator="move">
+      <label>Остаток бюджета сейчас, ₽/мес.<input type="number" inputmode="numeric" min="-1000000000" max="1000000000" required></label>
+      <label>Остаток бюджета после переезда, ₽/мес.<input type="number" inputmode="numeric" min="-1000000000" max="1000000000" required></label>
+      <label>Разовые расходы на переезд, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <button type="submit">Рассчитать</button>
+    </form>
+    <noscript><p>Для выполнения расчёта включите JavaScript.</p></noscript>
+    <section class="decision-result" tabindex="-1" aria-labelledby="decision-result-title" hidden>
+      <h2 id="decision-result-title">Результат</h2>
+      <dl></dl>
+    </section>
+    <p>Срок окупаемости рассчитан при постоянной разнице между ежемесячными бюджетами.</p>
+  </main>
+</body>
+</html>
