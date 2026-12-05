@@ -1,0 +1,181 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  align-items: center;
+  column-gap: 24px;
+  row-gap: 24px;
+  padding-top: 114px;
+}
+
+.hero .hero-copy {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+}
+
+.hero .hero-copy h1 {
+  font-size: clamp(48px, 5.55vw, 92px);
+}
+
+.hero .orbit {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  position: relative;
+  inset: auto;
+  width: min(100%, 550px);
+  height: auto;
+  aspect-ratio: 1;
+  container-type: inline-size;
+}
+
+.hero .hero-stats {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  position: relative;
+  inset: auto;
+}
+
+.orbit .saturn-field,
+.orbit .orbit-dot,
+.orbit .orbit-core i,
+.orbit .orbit-ring.outer::after {
+  display: none;
+}
+
+.orbit .orbit-ring {
+  width: var(--diameter);
+  height: var(--diameter);
+  pointer-events: none;
+}
+
+.orbit .orbit-ring.outer { --diameter: 73%; }
+.orbit .orbit-ring.inner { --diameter: 62%; }
+
+.orbit .orbit-core {
+  width: 23%;
+  height: 23%;
+  color: #fff;
+  font-size: clamp(11px, 3.2cqw, 18px);
+  line-height: 1.24;
+  background: radial-gradient(circle at 32% 22%, #d27850, #99391f 75%);
+}
+
+.orbit .orbit-card {
+  --radius: 36.5cqw;
+  inset: 50% auto auto 50%;
+  translate: -50% -50%;
+  width: 26%;
+  height: 26%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 3px;
+  border-radius: 50%;
+  text-align: center;
+  cursor: pointer;
+  transform: rotate(var(--angle)) translateX(var(--radius)) rotate(calc(-1 * var(--angle)));
+  animation: question-revolution 64s linear infinite;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.orbit .orbit-card.home { --angle: -150deg; }
+.orbit .orbit-card.expenses { --angle: -90deg; }
+.orbit .orbit-card.work { --angle: -30deg; }
+.orbit .orbit-card.mind { --angle: 30deg; }
+.orbit .orbit-card.pet { --angle: 150deg; }
+
+.orbit .orbit-card svg {
+  width: clamp(13px, 4.5cqw, 24px);
+  height: auto;
+}
+
+.orbit .orbit-card b {
+  font-size: clamp(8px, 2.8cqw, 15px);
+}
+
+.orbit .orbit-card span {
+  max-width: 90%;
+  font-size: clamp(8px, 2.2cqw, 12px);
+  line-height: 1.16;
+}
+
+.orbit .orbit-card:focus-visible {
+  outline: 2px solid #ee8b63;
+  outline-offset: 3px;
+}
+
+.orbit .orbit-pause {
+  position: absolute;
+  z-index: 5;
+  inset: 100% auto auto 50%;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  background: var(--ink);
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.orbit-pause input {
+  accent-color: #b94b2c;
+}
+
+.orbit:has(.orbit-card:is(:hover, :focus)),
+.orbit:has(.orbit-pause input:checked) {
+  --orbit-play-state: paused;
+}
+
+.orbit .orbit-card {
+  animation-play-state: var(--orbit-play-state, running);
+}
+
+@keyframes question-revolution {
+  to {
+    transform: rotate(calc(var(--angle) + 360deg)) translateX(var(--radius))
+      rotate(calc(-1 * var(--angle) - 360deg));
+  }
+}
+
+@media (width <= 1050px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 26px;
+  }
+
+  .hero .orbit {
+    grid-column: 1;
+    grid-row: 2;
+    opacity: 1 !important;
+  }
+
+  .hero .hero-stats {
+    grid-row: 3;
+    margin-top: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit .orbit-card { animation: none; }
+  .orbit .orbit-pause { display: none; }
+}
+
+@media (width <= 700px) {
+  .hero .hero-copy h1 { font-size: clamp(32px, 8vw, 48px); }
+}
+
+.orbit .orbit-card.child { --angle: 90deg; }
+.orbit .orbit-card.child svg,.child-budget .ticket-top svg{color:var(--green)}
+.child-budget .budget-ticket{background:linear-gradient(155deg,#1d2c25,#151e1a);border-color:#a9cbb83d}
+.child-budget .ticket-top{color:#a9cbb8}
+.child-budget .budget-ticket:after{border-color:#a9cbb82b}
+.light .child-budget .budget-ticket{background:linear-gradient(155deg,#edf3e9,#e0e9df);border-color:#496e593d}
+.light .child-budget .ticket-top,.light .child-budget .ticket-top svg{color:#365e49}
+.scenario-links{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+
+.segmented.pet-kind{grid-template-columns:repeat(2,minmax(0,1fr))}
