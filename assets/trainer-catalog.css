@@ -70,6 +70,17 @@ a:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
 }
 .catalog-intro h1 span { color: var(--orange); }
 .catalog-intro p { max-width: 29rem; margin: 1.25rem 0 0; color: var(--muted); }
+.orbit-control {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin-top: 1.1rem;
+  color: var(--muted);
+  font-size: .85rem;
+  cursor: pointer;
+}
+.orbit-control input { margin: 0; accent-color: var(--accent); }
+.orbit-control input:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
 .orbit {
   position: absolute;
   z-index: -1;
@@ -88,6 +99,20 @@ a:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
 }
 .orbit i:nth-child(2) { transform: rotate(-37deg) scaleY(.5); }
 .orbit i:nth-child(3) { transform: rotate(90deg) scaleY(.5); }
+.orbit i::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -.4rem;
+  width: .8rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 1.5rem #d3ecdf88;
+  transform: translateY(-50%);
+}
+.orbit i:nth-child(2)::before { background: #eab86b; }
+.orbit i:nth-child(3)::before { background: var(--orange); }
 .orbit::after {
   content: "";
   position: absolute;
@@ -136,6 +161,29 @@ a:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
 .trainer-card h3 { margin: 0; font-size: 1.16rem; line-height: 1.3; }
 .trainer-card p { margin: .55rem 0 1.15rem; color: var(--muted); font-size: .94rem; }
 .card-action { display: flex; justify-content: space-between; margin-top: auto; color: var(--accent); font-size: .88rem; font-weight: 800; }
+@keyframes catalog-orbit {
+  from { transform: translateY(-50%) rotate(0); }
+  to { transform: translateY(-50%) rotate(360deg); }
+}
+@keyframes catalog-arrive {
+  from { opacity: 0; transform: translateY(.85rem); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .orbit { animation: catalog-orbit 50s linear infinite; }
+  .orbit-control:has(input:checked) + .orbit { animation-play-state: paused; }
+  .catalog-intro h1, .catalog-intro p, .categories, .trainer-group:first-of-type .trainer-card {
+    animation: catalog-arrive .55s ease-out backwards;
+  }
+  .catalog-intro p, .trainer-group:first-of-type li:nth-child(2) .trainer-card { animation-delay: .08s; }
+  .categories, .trainer-group:first-of-type li:nth-child(3) .trainer-card { animation-delay: .16s; }
+  .trainer-group:first-of-type li:nth-child(4) .trainer-card { animation-delay: .24s; }
+  .trainer-card { transition: background-color .18s ease, border-color .18s ease, transform .18s ease; }
+  .trainer-card:hover { transform: translateY(-3px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbit-control { display: none; }
+}
 @media (max-width: 40rem) {
   .wrap { width: calc(100% - 2rem); }
   .catalog-intro { margin-top: 1.25rem; padding: 1.5rem; }
