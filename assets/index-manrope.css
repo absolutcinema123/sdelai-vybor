@@ -2,6 +2,10 @@
 
 
 @media (width <= 760px) {
+  body {
+    min-width: 0;
+  }
+
   body,
   .hero-copy > p,
   .section-copy > p,
