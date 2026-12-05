@@ -1,7 +1,7 @@
 .decision-links, .decision-page {
   font-family: Manrope, system-ui, sans-serif;
-  color: #eef1fa;
-  background: #070a12;
+  color: #f2f0e9;
+  background: #0e1210;
 }
 .decision-links {
   display: flex;
@@ -10,22 +10,26 @@
   align-items: baseline;
   gap: .35rem 1.15rem;
   padding: .65rem 1rem;
-  border-bottom: 1px solid #29334b;
+  border-bottom: 1px solid #8eaf9e40;
   font-size: .9rem;
 }
-.decision-links a, .decision-page a { color: #b7c8ff; }
+.decision-links a, .decision-page a { color: #d3ecdf; }
 .decision-page { margin: 0; color-scheme: dark; }
 .decision-page main {
   width: min(100% - 2rem, 42rem);
   margin: clamp(2rem, 8vw, 5rem) auto;
 }
 .decision-page h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.1; }
-.decision-page p { color: #c3ccdf; line-height: 1.6; }
+.decision-page p { color: #aebdb6; line-height: 1.6; }
 .decision-form {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
   gap: 1rem;
   margin-block: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #8eaf9e40;
+  border-radius: 1.125rem;
+  background: #17241f;
 }
 .decision-form label { display: grid; align-content: space-between; gap: .45rem; }
 .decision-form input, .decision-form button {
@@ -36,21 +40,21 @@
   border-radius: .65rem;
   font: inherit;
 }
-.decision-form input { background: #11182a; border: 1px solid #526081; }
+.decision-form input { background: #101914; border: 1px solid #8eaf9e66; }
 .decision-form button {
   grid-column: 1 / -1;
-  background: #b7c8ff;
-  color: #071022;
+  background: #d3ecdf;
+  color: #13251b;
   border: 0;
   font-weight: 800;
   cursor: pointer;
 }
 .decision-page :focus-visible, .decision-links :focus-visible {
-  outline: 2px solid #b7c8ff;
+  outline: 2px solid #ee7046;
   outline-offset: 3px;
 }
-.decision-result { border-top: 1px solid #526081; }
-.decision-result dt { color: #c3ccdf; }
+.decision-result { border-top: 1px solid #8eaf9e40; }
+.decision-result dt { color: #aebdb6; }
 .decision-result dd { font-size: 1.25rem; font-weight: 800; margin: .25rem 0 1rem; }
 .decision-catalog { list-style: none; padding: 0; }
 .decision-catalog li { padding-block: 1rem; border-top: 1px solid #29334b; }
