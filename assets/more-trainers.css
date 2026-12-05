@@ -1,0 +1,33 @@
+.scenario-links .more-trainers {
+  grid-column: 1 / -1;
+}
+
+.more-trainers summary {
+  width: fit-content;
+  min-height: 44px;
+  padding: .6rem .85rem;
+  color: var(--scenario-icon);
+  font-weight: 775;
+  cursor: pointer;
+}
+
+.more-trainers summary:focus-visible {
+  outline: 2px solid #f98b65;
+  outline-offset: 3px;
+  border-radius: .45rem;
+}
+
+.more-trainers-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 10px;
+  padding-top: .5rem;
+}
+
+.scenario-links .more-trainers-options a {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.more-trainers-options a span:last-child {
+  color: var(--scenario-icon);
+}

@@ -10,14 +10,25 @@
     <script type="module" crossorigin src="/assets/index-6deb734f96d0.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-manrope.css?v=mobile-type-2">
     <link rel="stylesheet" href="/assets/question-orbits-budget.css">
-    <link rel="stylesheet" href="/assets/decisions.css?v=site-theme">
+    <link rel="stylesheet" href="/assets/more-trainers.css">
+    <script defer src="/assets/more-trainers.js"></script>
   <link rel="canonical" href="https://sdelai-vybor.ru/"></head>
   <body>
-    <nav class="decision-links" aria-label="Тренажёры решений">
-      <a href="/tests/">Все тренажёры решений</a>
-      <a href="/move/">Переезжать или остаться?</a>
-      <a href="/course-value/">Стоит ли платить за обучение?</a>
-    </nav>
     <div id="root"></div>
+    <template id="more-trainers">
+      <details class="more-trainers">
+        <summary>Ещё тренажёры</summary>
+        <div class="more-trainers-options">
+          <a href="/move/"><span>Переезжать или остаться?</span><span aria-hidden="true">›</span></a>
+          <a href="/course-value/"><span>Стоит ли платить за обучение?</span><span aria-hidden="true">›</span></a>
+          <a href="/vacation/"><span>Потяну ли я отпуск?</span><span aria-hidden="true">›</span></a>
+          <a href="/living-together/"><span>Съезжаться или пока жить отдельно?</span><span aria-hidden="true">›</span></a>
+          <a href="/repair-or-replace/"><span>Ремонтировать или заменить?</span><span aria-hidden="true">›</span></a>
+          <a href="/side-job/"><span>Брать подработку или оставить время себе?</span><span aria-hidden="true">›</span></a>
+          <a href="/career-break/"><span>Потяну ли я перерыв в работе?</span><span aria-hidden="true">›</span></a>
+          <a href="/installment-or-save/"><span>Брать в рассрочку или накопить?</span><span aria-hidden="true">›</span></a>
+        </div>
+      </details>
+    </template>
   </body>
 </html>
