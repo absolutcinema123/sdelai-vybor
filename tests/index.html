@@ -3,35 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a12">
   <meta name="description" content="Бесплатные интерактивные расчёты для решений о работе, покупках, жилье и поездках.">
   <link rel="canonical" href="https://sdelai-vybor.ru/tests/">
   <link rel="stylesheet" href="/fonts/manrope.css">
-  <link rel="stylesheet" href="/assets/decisions.css">
+  <link rel="stylesheet" href="/assets/trainer-catalog.css">
   <title>Тренажёры решений — Сделай выбор</title>
 </head>
-<body class="decision-page">
-  <main>
-    <a href="/">На главную</a>
-    <h1>Тренажёры решений</h1>
-    <ul class="decision-catalog">
-      <li><a href="/course-value/">Стоит ли платить за обучение?</a><p>Оцените стоимость курса и прибавку к доходу для окупаемости.</p></li>
-      <li><a href="/vacation/">Потяну ли я отпуск?</a><p>Сложите расходы на поездку и проверьте, сколько денег останется до следующей зарплаты.</p></li>
-      <li><a href="/living-together/">Съезжаться или пока жить отдельно?</a><p>Сравните общий бюджет до и после съезда и рассчитайте вклад каждого.</p></li>
-      <li><a href="/repair-or-replace/">Ремонтировать или заменить?</a><p>Сравните стоимость за месяц использования. Укажите, сколько вещь прослужит после ремонта и сколько прослужит новая.</p></li>
-      <li><a href="/side-job/">Брать подработку или оставить время себе?</a><p>Оцените чистый доход за час с учётом подготовки и дороги и посмотрите, сколько свободного времени останется.</p></li>
-      <li><a href="/career-break/">Потяну ли я перерыв в работе?</a><p>Узнайте, на сколько хватит накоплений, если во время перерыва и поиска работы дохода не будет.</p></li>
-      <li><a href="/installment-or-save/">Брать в рассрочку или накопить?</a><p>Сравните цену при оплате сразу с полной стоимостью рассрочки и проверьте нагрузку на бюджет.</p></li>
-      <li><a href="/move/">Переезжать или остаться?</a><p>Сравните бюджет до и после переезда.</p></li>
-    </ul>
-    <h2>Другие тренажёры сайта</h2>
-    <ul class="decision-catalog">
-      <li><a href="/mortgage/">Ипотека или аренда?</a></li>
-      <li><a href="/career/">Стоит ли менять работу?</a></li>
-      <li><a href="/expenses/">Куда уходит зарплата?</a></li>
-      <li><a href="/#dog">Расходы на питомца</a></li>
-      <li><a href="/#child">Семейный бюджет с ребёнком</a></li>
-      <li><a href="/#mental">Как вы на самом деле?</a></li>
-    </ul>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">сделай <strong>выбор</strong></a>
+      <a class="home-link" href="/">На главную</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <header class="catalog-intro">
+      <h1>Тренажёры<br>решений</h1>
+      <p>Сравните варианты и посмотрите, как каждый повлияет на деньги, время и планы.</p>
+      <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+    </header>
+    <nav class="categories" aria-label="Темы тренажёров">
+      <a href="#work">Работа и обучение</a>
+      <a href="#home">Дом и семья</a>
+      <a href="#money">Деньги и покупки</a>
+      <a href="#wellness">Самочувствие</a>
+    </nav>
+    <section class="trainer-group" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Работа и обучение</h2>
+      <ul class="trainer-grid">
+        <li>
+          <a class="trainer-card" href="/career/">
+            <h3>Стоит ли менять работу?</h3>
+            <p>Оцените нагрузку, запас денег и готовность к смене работы.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/course-value/">
+            <h3>Стоит ли платить за обучение?</h3>
+            <p>Оцените полную стоимость курса и нужную прибавку к доходу.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/side-job/">
+            <h3>Брать подработку или оставить время себе?</h3>
+            <p>Оцените чистый доход за час с учётом подготовки и дороги и посмотрите, сколько свободного времени останется.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/career-break/">
+            <h3>Потяну ли я перерыв в работе?</h3>
+            <p>Узнайте, на сколько хватит накоплений, если во время перерыва и поиска работы дохода не будет.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section class="trainer-group" id="home" aria-labelledby="home-heading">
+      <h2 id="home-heading">Дом и семья</h2>
+      <ul class="trainer-grid">
+        <li>
+          <a class="trainer-card" href="/move/">
+            <h3>Переезжать или остаться?</h3>
+            <p>Сравните бюджет до и после переезда.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/living-together/">
+            <h3>Съезжаться или пока жить отдельно?</h3>
+            <p>Сравните общий бюджет до и после съезда и рассчитайте вклад каждого.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/mortgage/">
+            <h3>Ипотека или аренда?</h3>
+            <p>Сравните платежи и стоимость жилья на выбранном горизонте.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/#child">
+            <h3>Семейный бюджет с ребёнком</h3>
+            <p>Посчитайте, как изменятся расходы семьи.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/#dog">
+            <h3>Расходы на питомца</h3>
+            <p>Оцените расходы на корм, ветеринара и уход.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section class="trainer-group" id="money" aria-labelledby="money-heading">
+      <h2 id="money-heading">Деньги и покупки</h2>
+      <ul class="trainer-grid">
+        <li>
+          <a class="trainer-card" href="/expenses/">
+            <h3>Куда уходит зарплата?</h3>
+            <p>Соберите расходы и узнайте, сколько денег остаётся.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/installment-or-save/">
+            <h3>Брать в рассрочку или накопить?</h3>
+            <p>Сравните цену при оплате сразу с полной стоимостью рассрочки и проверьте нагрузку на бюджет.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/repair-or-replace/">
+            <h3>Ремонтировать или заменить?</h3>
+            <p>Сравните стоимость за месяц использования. Укажите, сколько вещь прослужит после ремонта и сколько прослужит новая.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="trainer-card" href="/vacation/">
+            <h3>Потяну ли я отпуск?</h3>
+            <p>Сложите расходы на поездку и проверьте, сколько денег останется до следующей зарплаты.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section class="trainer-group" id="wellness" aria-labelledby="wellness-heading">
+      <h2 id="wellness-heading">Самочувствие</h2>
+      <ul class="trainer-grid">
+        <li>
+          <a class="trainer-card" href="/#mental">
+            <h3>Как вы на самом деле?</h3>
+            <p>Ответьте на вопросы об усталости, сне и тревоге.</p>
+            <span class="card-action" aria-hidden="true">Открыть <span>↗</span></span>
+          </a>
+        </li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
