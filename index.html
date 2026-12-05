@@ -10,25 +10,30 @@
     <script type="module" crossorigin src="/assets/index-6deb734f96d0.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-manrope.css?v=mobile-type-2">
     <link rel="stylesheet" href="/assets/question-orbits-budget.css">
-    <link rel="stylesheet" href="/assets/more-trainers.css">
-    <script defer src="/assets/more-trainers.js"></script>
+    <link rel="stylesheet" href="/assets/more-trainers.css?v=galaxy">
+    <script defer src="/assets/more-trainers.js?v=galaxy"></script>
   <link rel="canonical" href="https://sdelai-vybor.ru/"></head>
   <body>
     <div id="root"></div>
-    <template id="more-trainers">
-      <details class="more-trainers">
-        <summary>Ещё тренажёры</summary>
-        <div class="more-trainers-options">
-          <a href="/move/"><span>Переезжать или остаться?</span><span aria-hidden="true">›</span></a>
-          <a href="/course-value/"><span>Стоит ли платить за обучение?</span><span aria-hidden="true">›</span></a>
-          <a href="/vacation/"><span>Потяну ли я отпуск?</span><span aria-hidden="true">›</span></a>
-          <a href="/living-together/"><span>Съезжаться или пока жить отдельно?</span><span aria-hidden="true">›</span></a>
-          <a href="/repair-or-replace/"><span>Ремонтировать или заменить?</span><span aria-hidden="true">›</span></a>
-          <a href="/side-job/"><span>Брать подработку или оставить время себе?</span><span aria-hidden="true">›</span></a>
-          <a href="/career-break/"><span>Потяну ли я перерыв в работе?</span><span aria-hidden="true">›</span></a>
-          <a href="/installment-or-save/"><span>Брать в рассрочку или накопить?</span><span aria-hidden="true">›</span></a>
-        </div>
-      </details>
+    <template id="galaxy-trainers">
+      <a class="orbit-card orbit-extra" style="--angle: -90deg" href="/move/" aria-label="Переезжать или остаться?"><span class="trainer-symbol" aria-hidden="true">➜</span><b>Переезд</b></a>
+      <a class="orbit-card orbit-extra" style="--angle: -45deg" href="/course-value/" aria-label="Стоит ли платить за обучение?"><span class="trainer-symbol" aria-hidden="true">✦</span><b>Учёба</b></a>
+      <a class="orbit-card orbit-extra" style="--angle: 0deg" href="/vacation/" aria-label="Потяну ли я отпуск?"><span class="trainer-symbol" aria-hidden="true">☀</span><b>Отпуск</b></a>
+      <a class="orbit-card orbit-extra" style="--angle: 45deg" href="/living-together/" aria-label="Съезжаться или пока жить отдельно?"><span class="trainer-symbol" aria-hidden="true">⌂</span><b>Съехаться</b></a>
+      <a class="orbit-card orbit-extra" style="--angle: 90deg" href="/repair-or-replace/" aria-label="Ремонтировать или заменить?"><span class="trainer-symbol" aria-hidden="true">◇</span><b>Ремонт</b></a>
+      <a class="orbit-card orbit-extra" style="--angle: 135deg" href="/side-job/" aria-label="Брать подработку или оставить время себе?"><span class="trainer-symbol" aria-hidden="true">+</span><b>Подработка</b></a>
+      <a class="orbit-card orbit-extra" style="--angle: 180deg" href="/career-break/" aria-label="Потяну ли я перерыв в работе?"><span class="trainer-symbol" aria-hidden="true">Ⅱ</span><b>Перерыв</b></a>
+      <a class="orbit-card orbit-extra" style="--angle: 225deg" href="/installment-or-save/" aria-label="Брать в рассрочку или накопить?"><span class="trainer-symbol" aria-hidden="true">₽</span><b>Рассрочка</b></a>
+    </template>
+    <template id="additional-trainer-links">
+      <a class="extra-trainer-link" href="/move/"><span class="trainer-symbol" aria-hidden="true">➜</span><span>Переезжать или остаться?</span><span aria-hidden="true">›</span></a>
+      <a class="extra-trainer-link" href="/course-value/"><span class="trainer-symbol" aria-hidden="true">✦</span><span>Стоит ли платить за обучение?</span><span aria-hidden="true">›</span></a>
+      <a class="extra-trainer-link" href="/vacation/"><span class="trainer-symbol" aria-hidden="true">☀</span><span>Потяну ли я отпуск?</span><span aria-hidden="true">›</span></a>
+      <a class="extra-trainer-link" href="/living-together/"><span class="trainer-symbol" aria-hidden="true">⌂</span><span>Съезжаться или пока жить отдельно?</span><span aria-hidden="true">›</span></a>
+      <a class="extra-trainer-link" href="/repair-or-replace/"><span class="trainer-symbol" aria-hidden="true">◇</span><span>Ремонтировать или заменить?</span><span aria-hidden="true">›</span></a>
+      <a class="extra-trainer-link" href="/side-job/"><span class="trainer-symbol" aria-hidden="true">+</span><span>Брать подработку или оставить время себе?</span><span aria-hidden="true">›</span></a>
+      <a class="extra-trainer-link" href="/career-break/"><span class="trainer-symbol" aria-hidden="true">Ⅱ</span><span>Потяну ли я перерыв в работе?</span><span aria-hidden="true">›</span></a>
+      <a class="extra-trainer-link" href="/installment-or-save/"><span class="trainer-symbol" aria-hidden="true">₽</span><span>Брать в рассрочку или накопить?</span><span aria-hidden="true">›</span></a>
     </template>
   </body>
 </html>

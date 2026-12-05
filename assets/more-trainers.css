@@ -1,33 +1,47 @@
-.scenario-links .more-trainers {
-  grid-column: 1 / -1;
+.orbit-expanded .orbit-ring.outer { --diameter: 83%; }
+.orbit-expanded .orbit-ring.inner { --diameter: 48%; }
+
+.orbit.orbit-expanded .orbit-core {
+  width: 16%;
+  height: 16%;
+  font-size: clamp(9px, 2.4cqw, 14px);
 }
 
-.more-trainers summary {
-  width: fit-content;
-  min-height: 44px;
-  padding: .6rem .85rem;
+.orbit.orbit-expanded .orbit-card {
+  --radius: 24cqw;
+  width: 17%;
+  height: 17%;
+  gap: 2px;
+}
+
+.orbit.orbit-expanded .orbit-extra {
+  --radius: 41.5cqw;
+  text-decoration: none;
+  border-color: #9cc9b15a;
+}
+
+.orbit-expanded .orbit-card b {
+  font-size: clamp(7px, 2.12cqw, 12px);
+  white-space: nowrap;
+}
+
+.orbit-expanded .orbit-card span { font-size: clamp(7px, 1.65cqw, 9px); }
+.orbit-expanded .orbit-card svg { width: clamp(12px, 3.2cqw, 18px); }
+
+.orbit-expanded .orbit-extra .trainer-symbol {
+  color: var(--green);
+  font-size: clamp(11px, 3.25cqw, 18px);
+  line-height: 1;
+}
+
+.scenario-links .trainer-symbol {
+  width: 18px;
   color: var(--scenario-icon);
-  font-weight: 775;
-  cursor: pointer;
+  text-align: center;
 }
 
-.more-trainers summary:focus-visible {
-  outline: 2px solid #f98b65;
-  outline-offset: 3px;
-  border-radius: .45rem;
-}
+.scenario-links .extra-trainer-link span:last-child { color: var(--scenario-icon); }
 
-.more-trainers-options {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: 10px;
-  padding-top: .5rem;
-}
-
-.scenario-links .more-trainers-options a {
-  grid-template-columns: minmax(0, 1fr) auto;
-}
-
-.more-trainers-options a span:last-child {
-  color: var(--scenario-icon);
+@media (width <= 520px) {
+  .orbit-expanded .orbit-card:not(.orbit-extra) span { font-size: 0; }
 }
