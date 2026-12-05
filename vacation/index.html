@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сложите расходы на поездку и проверьте, сколько денег останется до следующей зарплаты.">
+  <link rel="canonical" href="https://sdelai-vybor.ru/vacation/">
+  <link rel="stylesheet" href="/fonts/manrope.css">
+  <link rel="stylesheet" href="/assets/decisions.css">
+  <script type="module" src="/assets/extra-decision-ui.mjs"></script>
+  <title>Потяну ли я отпуск? — Сделай выбор</title>
+</head>
+<body class="decision-page">
+  <main>
+    <a href="/tests/">Все тренажёры</a>
+    <h1>Потяну ли я отпуск?</h1>
+    <p>Сложите расходы на поездку и проверьте, сколько денег останется до следующей зарплаты.</p>
+    <form class="decision-form" data-calculator="vacation">
+      <label>Деньги, доступные до следующей зарплаты, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Обязательные расходы до зарплаты, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Билеты и жильё, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Еда, транспорт и прочие расходы поездки, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <button type="submit">Рассчитать</button>
+    </form>
+    <noscript><p>Для выполнения расчёта включите JavaScript.</p></noscript>
+    <section class="decision-result" tabindex="-1" aria-labelledby="decision-result-title" hidden>
+      <h2 id="decision-result-title">Результат</h2>
+      <dl></dl>
+    </section>
+  </main>
+</body>
+</html>

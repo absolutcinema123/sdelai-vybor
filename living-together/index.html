@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сравните общий бюджет до и после съезда и рассчитайте вклад каждого.">
+  <link rel="canonical" href="https://sdelai-vybor.ru/living-together/">
+  <link rel="stylesheet" href="/fonts/manrope.css">
+  <link rel="stylesheet" href="/assets/decisions.css">
+  <script type="module" src="/assets/extra-decision-ui.mjs"></script>
+  <title>Съезжаться или пока жить отдельно? — Сделай выбор</title>
+</head>
+<body class="decision-page">
+  <main>
+    <a href="/tests/">Все тренажёры</a>
+    <h1>Съезжаться или пока жить отдельно?</h1>
+    <p>Сравните общий бюджет до и после съезда и рассчитайте вклад каждого.</p>
+    <form class="decision-form" data-calculator="living-together">
+      <label>Ваши ежемесячные расходы сейчас, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Расходы партнёра сейчас, ₽/мес.<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Общие расходы после съезда, ₽/мес.<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Возвратный залог, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Обустройство и переезд, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Ваша доля в общих расходах, %<input type="number" inputmode="numeric" min="0" max="100" required></label>
+      <button type="submit">Рассчитать</button>
+    </form>
+    <noscript><p>Для выполнения расчёта включите JavaScript.</p></noscript>
+    <section class="decision-result" tabindex="-1" aria-labelledby="decision-result-title" hidden>
+      <h2 id="decision-result-title">Результат</h2>
+      <dl></dl>
+    </section>
+    <p>Для залога и обустройства используется та же доля, что и для ежемесячных расходов.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сравните цену при оплате сразу с полной стоимостью рассрочки и проверьте нагрузку на бюджет.">
+  <link rel="canonical" href="https://sdelai-vybor.ru/installment-or-save/">
+  <link rel="stylesheet" href="/fonts/manrope.css">
+  <link rel="stylesheet" href="/assets/decisions.css">
+  <script type="module" src="/assets/extra-decision-ui.mjs"></script>
+  <title>Брать в рассрочку или накопить? — Сделай выбор</title>
+</head>
+<body class="decision-page">
+  <main>
+    <a href="/tests/">Все тренажёры</a>
+    <h1>Брать в рассрочку или накопить?</h1>
+    <p>Сравните цену при оплате сразу с полной стоимостью рассрочки и проверьте нагрузку на бюджет.</p>
+    <form class="decision-form" data-calculator="installment-or-save">
+      <label>Цена при оплате сразу, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Уже отложено, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Первый взнос по рассрочке, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Срок рассрочки, месяцев<input type="number" inputmode="numeric" min="1" max="1200" required></label>
+      <label>Ежемесячный платёж, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Дополнительные комиссии за весь срок, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Свободно в месяц после обязательных расходов, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <button type="submit">Рассчитать</button>
+    </form>
+    <noscript><p>Для выполнения расчёта включите JavaScript.</p></noscript>
+    <section class="decision-result" tabindex="-1" aria-labelledby="decision-result-title" hidden>
+      <h2 id="decision-result-title">Результат</h2>
+      <dl></dl>
+    </section>
+    <p>Укажите все комиссии. Взнос и комиссии входят в полную стоимость, а остаток за обычный месяц рассчитан после ежемесячного платежа.</p>
+  </main>
+</body>
+</html>

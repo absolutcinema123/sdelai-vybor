@@ -52,3 +52,7 @@
 .decision-result { border-top: 1px solid #526081; }
 .decision-result dt { color: #c3ccdf; }
 .decision-result dd { font-size: 1.25rem; font-weight: 800; margin: .25rem 0 1rem; }
+.decision-catalog { list-style: none; padding: 0; }
+.decision-catalog li { padding-block: 1rem; border-top: 1px solid #29334b; }
+.decision-catalog a { font-size: 1.15rem; font-weight: 800; }
+.decision-catalog p { margin: .35rem 0 0; }

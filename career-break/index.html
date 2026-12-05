@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Узнайте, на сколько хватит накоплений, если во время перерыва и поиска работы дохода не будет.">
+  <link rel="canonical" href="https://sdelai-vybor.ru/career-break/">
+  <link rel="stylesheet" href="/fonts/manrope.css">
+  <link rel="stylesheet" href="/assets/decisions.css">
+  <script type="module" src="/assets/extra-decision-ui.mjs"></script>
+  <title>Потяну ли я перерыв в работе? — Сделай выбор</title>
+</head>
+<body class="decision-page">
+  <main>
+    <a href="/tests/">Все тренажёры</a>
+    <h1>Потяну ли я перерыв в работе?</h1>
+    <p>Узнайте, на сколько хватит накоплений, если во время перерыва и поиска работы дохода не будет.</p>
+    <form class="decision-form" data-calculator="career-break">
+      <label>Доступные накопления, ₽<input type="number" inputmode="numeric" min="0" max="1000000000" required></label>
+      <label>Обязательные расходы в месяц, ₽<input type="number" inputmode="numeric" min="1" max="1000000000" required></label>
+      <label>Планируемый перерыв, месяцев<input type="number" inputmode="numeric" min="0" max="1200" required></label>
+      <label>Ожидаемый поиск работы после перерыва, месяцев<input type="number" inputmode="numeric" min="0" max="1200" required></label>
+      <button type="submit">Рассчитать</button>
+    </form>
+    <noscript><p>Для выполнения расчёта включите JavaScript.</p></noscript>
+    <section class="decision-result" tabindex="-1" aria-labelledby="decision-result-title" hidden>
+      <h2 id="decision-result-title">Результат</h2>
+      <dl></dl>
+    </section>
+  </main>
+</body>
+</html>
